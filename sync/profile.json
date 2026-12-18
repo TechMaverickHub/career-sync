@@ -1,3 +1,22 @@
 {
-  "profile": null
+  "profile": {
+    "career_goals": "My goal is to transition into a specialized AI Engineer / Applied AI Engineer role, leveraging my 3+ years of Python backend development experience and M.Tech in Data Science.\n\nI want to build production-grade AI systems with a strong focus on Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), AI agents, and intelligent automation.\n\nMy technical focus areas include:\n- Designing scalable LLM-powered applications and AI services.\n- Improving RAG performance through hybrid search, reranking, retrieval precision, and evaluation metrics.\n- Building agentic workflows using LangChain, LangGraph, MCP, and tool calling.\n- Developing scalable backend architectures using Python, FastAPI, Django, PostgreSQL, Redis, Celery, and Kafka.\n- Exploring LLM fine-tuning, embeddings, vector databases, and model evaluation.\n- Learning production AI infrastructure, Docker, Kubernetes, CI/CD, cloud deployment, and observability.\n\nI aim to work on real-world AI products in product-based companies, AI-first startups, or global technology organizations where I can contribute to architecture, backend engineering, and end-to-end AI system development.\n\nMy immediate objective is to secure an AI/LLM Engineer role and progressively grow into an AI Systems Architect capable of designing reliable, scalable, and production-ready AI solutions.",
+    "experience_years": 3.5,
+    "preferred_company_types": [
+      "Product",
+      "Startup",
+      "MNC",
+      "GCC"
+    ],
+    "preferred_locations": [
+      "Gurgaon",
+      "Noida",
+      "Remote",
+      "Bengaluru"
+    ],
+    "target_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ]
+  }
 }
