@@ -1,3 +1,166 @@
 {
-  "skills": []
+  "skills": [
+    {
+      "category": "Concepts",
+      "name": "API Design",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Vector DBs",
+      "name": "Chroma",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Tools",
+      "name": "Cloud Vision",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "Django",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "Django/DRF + PostGIS",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "DRF",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Vector DBs",
+      "name": "FAISS",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "FastAPI",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Tools",
+      "name": "Google Earth Engine",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "Hugging Face",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "Java",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "LangChain",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "LLMs",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Concepts",
+      "name": "Multi-tenant Architecture",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Data & Infra",
+      "name": "PostgreSQL",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "Python",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "PyTorch",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "RAG",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Concepts",
+      "name": "RBAC",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Tools",
+      "name": "Spring AOP",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "SQL",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Tools",
+      "name": "Streamlit",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Data & Infra",
+      "name": "Supabase",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Concepts",
+      "name": "System Design",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "TensorFlow",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Tools",
+      "name": "Vertex AutoML",
+      "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "WebSocket",
+      "proficiency": null,
+      "verification_status": "unverified"
+    }
+  ]
 }
