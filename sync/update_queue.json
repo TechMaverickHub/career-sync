@@ -6,6 +6,13 @@
       "queued_at": "2026-12-19T05:59:56.139932+00:00",
       "section": "headline",
       "status": "queued"
+    },
+    {
+      "approved_content": "LLMs, Python, LangChain, RAG, Django, FastAPI, Hugging Face, Machine Learning, PostgreSQL, Chroma, FAISS, pgvector, PyTorch, Semantic Search, TensorFlow, API Design, Cloud Vision, Data Modeling, Django/DRF + PostGIS, DRF",
+      "id": "fff24b63-bba2-4e1a-8fe6-f0a815544d64",
+      "queued_at": "2026-12-21T15:55:43.234282+00:00",
+      "section": "key_skills",
+      "status": "queued"
     }
   ]
 }
