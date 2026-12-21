@@ -19,6 +19,12 @@
       "verification_status": "unverified"
     },
     {
+      "category": "Concepts",
+      "name": "Data Modeling",
+      "proficiency": "advanced",
+      "verification_status": "unverified"
+    },
+    {
       "category": "Backend",
       "name": "Django",
       "proficiency": null,
@@ -56,8 +62,20 @@
     },
     {
       "category": "AI/ML",
+      "name": "Groq",
+      "proficiency": "intermediate",
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
       "name": "Hugging Face",
       "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "Hybrid Search",
+      "proficiency": "intermediate",
       "verification_status": "unverified"
     },
     {
@@ -74,14 +92,44 @@
     },
     {
       "category": "AI/ML",
+      "name": "Llama 3.x",
+      "proficiency": "intermediate",
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
       "name": "LLMs",
       "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "Machine Learning",
+      "proficiency": "intermediate",
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "MCP",
+      "proficiency": "beginner",
       "verification_status": "unverified"
     },
     {
       "category": "Concepts",
       "name": "Multi-tenant Architecture",
       "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Backend",
+      "name": "Node.js",
+      "proficiency": "beginner",
+      "verification_status": "unverified"
+    },
+    {
+      "category": "Vector DBs",
+      "name": "pgvector",
+      "proficiency": "intermediate",
       "verification_status": "unverified"
     },
     {
@@ -112,6 +160,18 @@
       "category": "Concepts",
       "name": "RBAC",
       "proficiency": null,
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "Semantic Search",
+      "proficiency": "advanced",
+      "verification_status": "unverified"
+    },
+    {
+      "category": "AI/ML",
+      "name": "SentenceTransformers",
+      "proficiency": "intermediate",
       "verification_status": "unverified"
     },
     {
